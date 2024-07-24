@@ -1,17 +1,12 @@
 # Disease Genes, Immunity and Infector Genes
 
+## What? 
 **Genetic Diseases**:
 
 RJW-Genes 2.2.0 introduces genetic diseases that are shared on sex. 
 
 Every gene has a chance to be spread on sex towards any pawn that is not immune against it. 
 The current default chances are between 2% and 10%. 
-
-*Why???* 
-
-Most of the genes so far were positive or neutral, 
-so I got some fair requests to introduce negative genes to keep xenotypes balanced. 
-I know that this is some overlap with the STD mod, but well ... you are free to turn things off? 
 
 **Genetic Infectors**:
 
@@ -28,10 +23,24 @@ Pawns can be immune to genetic diseases.
 This is either done with a specialised gene (`rjw_genes_genetic_disease_immunity`)
 or by genes giving specific immunities. 
 
-These extensions can be slapped on any gene, 
-but they are meant mostly to have infectors immune against their own diseases. 
-
 The genetic immunity is also used against some other genes, e.g. Genetic Immunity shields against `Twinkification` too. 
+
+## *Why???* 
+
+Most of the genes so far were positive or neutral, 
+so I got some fair requests to introduce negative genes to keep xenotypes balanced. 
+
+I know that this is some overlap with the STD mod, but well ... you are free to turn things off? 
+
+## How ? 
+
+- When two Pawns have Sex, there is a check if one (or both) have a genetic disease. 
+- For every disease, it is checked if
+  - the pawn is not immune
+  - the infection chance is met
+- then, the gene is added to the *infected*
+
+For *infector* style genes, the same pattern is followed. 
 
 ## Good to Know 
 
@@ -44,8 +53,9 @@ The genetic immunity is also used against some other genes, e.g. Genetic Immunit
 ## Configuration
 
 Infections can be 
-- {Settings} Turned off entirely 
-- {Settings} Spread only on penetrative sex
+- {Settings} Turned off entirely (default off - diseases are "on")
+- {Settings} Spread only on penetrative sex (default on)
+- {Settings} Whether the Genes should be added as Xenogenes or Endogenes (default Endogenes)
 - {XML} Infection-Chance Adjusted per XML
 - {XML} Immunity for and against Genes
 
@@ -83,6 +93,8 @@ Any gene can give immunity against any genetic disease using an extension:
 ```
 
 Such immunities can also be added via patches to non-rjw-genes-genes. But then I guess the load order is important. 
+
+They are meant mostly to have infectors immune against their own diseases. 
 
 **Using the Infector Genes & Templates** 
 

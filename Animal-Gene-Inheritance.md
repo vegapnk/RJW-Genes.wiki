@@ -65,7 +65,7 @@ There was a [PR#6](https://github.com/vegapnk/RJW-Genes/pull/6) that started add
 
 ## Further Reading 
 
-- the Vanilla Genetics Expanded (VGE) Hybridization are on a different page (TBD)
+- the Vanilla Genetics Expanded (VGE) Hybridization are on [a different page](https://github.com/vegapnk/RJW-Genes/wiki/Vanilla-Genetics-Expanded-Hybridization)
 - [Vanilla RaceKind Defs](https://github.com/vegapnk/RJW-Genes/blob/main/Common/Defs/RaceGeneDefs/RaceGeneDefs_Vanilla_Racegroups.xml) 
 
 ## Acknowledgements

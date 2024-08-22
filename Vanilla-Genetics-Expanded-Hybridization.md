@@ -7,6 +7,12 @@ it is possible that bestiality pregnancies result in Vanilla Genetic Expanded Hy
 
 $Human + Dog => Dogman$
 
+## Why? 
+
+The primary motivation was to have a good way for primitive tribes to access some of the VGE features without having to play days into the lategame. 
+
+The secondary reason is because it is a bit funny. 
+
 ## How ? 
 
 The possible combinations are described in XML, as `VGEHybridOffspringDefs` with two Lists: 
@@ -70,3 +76,9 @@ It is not impossible to bring this back, but this would also touch on some more 
 There was a major bug that made an overhaul necessary with 2.2.1, tracked in [#116](https://github.com/vegapnk/RJW-Genes/issues/116)
 
 I believe it would be possible to use this also to provide other race-changing things, outside of the Vanilla Genetics Expanded. 
+
+## Acknowledgements
+
+The initial implementation and Idea were from jaaldabaoth. 
+
+For the fixes in 2.2.1 ICBM16 helped a lot too with testing. 
